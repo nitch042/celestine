@@ -20,14 +20,14 @@ jobs:
     timeout-minutes: 40
     env:
       VERSION: ${{ github.event.inputs.version }}
-      KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+      KEYSTORE_PASSWORD: ${{ secrets.ASTROMUTT2142 }}
     steps:
       - uses: actions/checkout@v4
 
       - name: Check the signing secret is set
         run: |
           if [ -z "$KEYSTORE_PASSWORD" ]; then
-            echo "::error::The KEYSTORE_PASSWORD secret is missing. Add it under Settings, Secrets and variables, Actions."
+            echo "::error::The ASTROMUTT2142 secret (the signing key password) is missing. Add it under Settings, Secrets and variables, Actions."
             exit 1
           fi
 
