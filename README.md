@@ -39,6 +39,21 @@ Samsung Internet and Firefox work too. Look for **Install** or **Add to Home scr
 
 Open the link and click the small install icon at the right end of the address bar, or open the browser menu and choose **Install Celestine**. You can also just use it in a normal tab.
 
+## Android app file (APK)
+
+Prefer a regular app file instead of the web version? There's an Android APK too. It's the same app, packaged for Android.
+
+1. On your phone, open the [latest release](https://github.com/nitch042/celestine/releases/latest).
+2. Under **Assets**, tap the file that ends in **.apk** (for example `Celestine-1.0.0.apk`).
+3. When it finishes downloading, tap **Open**.
+4. If Android asks, allow installs from your browser (or your Files app) for this one time.
+5. If Google Play Protect says it's from an unknown developer, tap **More details**, then **Install anyway**. That warning shows up for any app that isn't from the Play Store.
+6. Tap **Install**, then **Open**.
+
+To update, download the newest `.apk` the same way and install it over the old one. Your saved people and settings stay.
+
+The Android app and the web version keep their saved information separately, so add your people again if you use both.
+
 ## Good to know
 
 - **Your information stays on your device.** The people you add and your settings are saved only in your browser or installed app. Nothing is sent anywhere, and there's no account to sign in to.

@@ -1,0 +1,14 @@
+{
+  "name": "celestine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Celestine - astrology, tarot, I Ching, numerology",
+  "scripts": {
+    "sync": "node prepare-www.js && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}

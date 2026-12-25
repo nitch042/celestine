@@ -1,0 +1,10 @@
+{
+  "appId": "app.celestine.astro",
+  "appName": "Celestine",
+  "webDir": "www",
+  "backgroundColor": "#0a1018",
+  "android": {
+    "allowMixedContent": false,
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}
